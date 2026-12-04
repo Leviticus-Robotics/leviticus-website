@@ -66,6 +66,12 @@ export const teamMembers: TeamMember[] = [
 		photo: "/src/assets/members_official/katie.jpeg",
 		photoCrop: "50% 22%",
 	},
+	{
+		name: "Arush Yadlapati", 
+		role: "Mentor",
+		bio: "...",
+		experiences: [/*"FTC Programming"*/]
+	}
 ];
 
 export const sponsors: Sponsor[] = [
