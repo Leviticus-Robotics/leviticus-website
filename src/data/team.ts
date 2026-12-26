@@ -73,7 +73,7 @@ export const teamMembers: TeamMember[] = [
 		experiences: [/*"FTC Programming", "Team Projects"*/],
 		photo: "/src/assets/members_official/arush.jpeg",
 		photoCrop: "50% 28%",
-	}
+	},
     {
 		name: "Samuel Kruger",
 		role: "Mentor",
