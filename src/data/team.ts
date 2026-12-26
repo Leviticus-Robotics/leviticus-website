@@ -71,7 +71,7 @@ export const teamMembers: TeamMember[] = [
 		role: "Mentor",
 		bio: "Arush is a senior at a high school in Washington state. He is on 23511, but not super active anymore. He specializes in all things FTC programming (except Kotlin and Blaze Rust), as well as Finance.",
 		experiences: [/*"FTC Programming", "Team Projects"*/],
-		photo: "/src/assets/members_official/arush.jpeg",
+		photo: "/src/assets/members_official/arush.png",
 		photoCrop: "50% 28%",
 	},
     {
@@ -79,7 +79,7 @@ export const teamMembers: TeamMember[] = [
 		role: "Mentor",
 		bio: "He loves ftc skibidi toilet 67.",
 		experiences: [/*"FTC Design", "Hardware"*/],
-		photo: "/src/assets/members_official/sam.jpeg",
+		photo: "/src/assets/members_official/sam.png",
 		photoCrop: "50% 28%",
 	}
 ];
