@@ -17,6 +17,7 @@ export const teamMembers: TeamMember[] = [
 		experiences: [/*"Java controls", "Computer vision experiments"*/],
 		photo: "/src/assets/members_official/matthew.jpeg",
 		photoCrop: "50% 22%",
+		photoRotation: 90,
 	},
 	{
 		name: "Noah Kim",
@@ -73,6 +74,7 @@ export const teamMembers: TeamMember[] = [
 		experiences: [/*"FTC Programming", "Team Projects"*/],
 		photo: "/src/assets/members_official/arush.png",
 		photoCrop: "50% 28%",
+		photoRotation: 90,
 	},
     {
 		name: "Samuel Kruger",
@@ -81,6 +83,7 @@ export const teamMembers: TeamMember[] = [
 		experiences: [/*"FTC Design", "Hardware"*/],
 		photo: "/src/assets/members_official/sam.png",
 		photoCrop: "50% 28%",
+		photoRotation: 90,
 	}
 ];
 
