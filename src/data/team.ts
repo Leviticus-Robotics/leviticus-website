@@ -82,7 +82,6 @@ export const teamMembers: TeamMember[] = [
 		bio: "He loves ftc skibidi toilet 67.",
 		experiences: [/*"FTC Design", "Hardware"*/],
 		photo: "/src/assets/members_official/sam.png",
-		photoCrop: "50% 28%",
 		photoRotation: 90,
 	}
 ];
