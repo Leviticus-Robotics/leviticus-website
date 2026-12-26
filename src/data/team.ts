@@ -15,7 +15,7 @@ export const teamMembers: TeamMember[] = [
 		role: "Software",
 		bio: "I'm a senior going to the The King's Academy. I enjoy programming robots and the often cumbersome process of debugging until midknight.... More importantly, I like dogs and birds but hate coachroaches, avocadoes, and cucumbers.",
 		experiences: [/*"Java controls", "Computer vision experiments"*/],
-		photo: "/src/assets/members_official/matthew.jpeg",
+		photo: "/src/assets/members_official/matthew.png",
 		photoCrop: "50% 22%",
 	},
 	{
