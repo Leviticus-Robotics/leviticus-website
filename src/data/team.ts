@@ -69,8 +69,18 @@ export const teamMembers: TeamMember[] = [
 	{
 		name: "Arush Yadlapati", 
 		role: "Mentor",
-		bio: "...",
-		experiences: [/*"FTC Programming"*/]
+		bio: "Arush is a senior at a high school in Washington state. He is on 23511, but not super active anymore. He specializes in all things FTC programming (except Kotlin and Blaze Rust), as well as Finance.",
+		experiences: [/*"FTC Programming", "Team Projects"*/],
+		photo: "/src/assets/members_official/arush.jpeg",
+		photoCrop: "50% 28%",
+	}
+    {
+		name: "Samuel Kruger",
+		role: "Mentor",
+		bio: "He loves ftc skibidi toilet 67.",
+		experiences: [/*"FTC Design", "Hardware"*/],
+		photo: "/src/assets/members_official/sam.jpeg",
+		photoCrop: "50% 28%",
 	}
 ];
 
