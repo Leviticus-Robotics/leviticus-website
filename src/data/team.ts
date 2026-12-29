@@ -79,7 +79,6 @@ export const teamMembers: TeamMember[] = [
 		role: "Mentor",
 		bio: "He loves ftc skibidi toilet 67.",
 		experiences: [/*"FTC Design", "Hardware"*/],
-		photo: "/src/assets/members_official/sam.png",
 	}
 ];
 
