@@ -69,7 +69,7 @@ export const teamMembers: TeamMember[] = [
 	{
 		name: "Arush Yadlapati", 
 		role: "Mentor",
-		bio: "Arush is a senior at a high school in Washington state. He is on 23511, but not super active anymore. He specializes in all things FTC programming (except Kotlin and Blaze Rust), as well as Finance.",
+		bio: "Arush is a senior at a highschool in Washington state, He is a former FTC participant on 23511, and he now serves as a referee for FTC tournaments. He specialize in programming & finance.",
 		experiences: [/*"FTC Programming", "Team Projects"*/],
 		photo: "/src/assets/members_official/arush.png",
 		photoCrop: "50% 28%",
